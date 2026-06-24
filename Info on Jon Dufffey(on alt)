@@ -1,0 +1,37 @@
+echo "# About Me - Jon Duffey" >> README.md
+echo "### Personal Info" >> README.md
+echo "- **Name:** Jon Duffey" >> README.md
+echo "- **Age:** 19 Years old" >> README.md
+echo "- **Birthday:** Halloween" >> README.md
+echo "- **Furry for who knows how long**" >> README.md
+echo "- **Became a furry because of iluvmeww**" >> README.md
+echo "- **Ex-moderator of a furry server (got fucked over)**" >> README.md
+echo "- **Moderator for Furr Hole server** (https://discord.gg/jDp9aJSjx7)" >> README.md
+echo "- **Twitch streamer for 3 years**" >> README.md
+echo "- **Favorite Twitch Streamers:** Jeely, Lydiaviolet, iluvmeww" >> README.md
+echo "- **On the spectrum of ASD (autism)**" >> README.md
+echo "- **Nice guy (to a point)**" >> README.md
+echo "- **Don't like rude people**" >> README.md
+echo "- **Have a dog:** Pitbull Terrier named Max" >> README.md
+echo "- **Morning person for fishing**" >> README.md
+echo "- **Have 6 GitHub accounts (don't ask why)**" >> README.md
+echo "- [Owner of Husky Count Bot with co-creator AV {be extremely careful}](https://discord.com/oauth2/authorize?client_id=1481351331447832586&permissions=0&integration_type=0&scope=bot)" >> README.md
+echo "- [Instagram shitpost account](https://www.instagram.com/jonduffey2006/)" >> README.md
+echo "" >> README.md
+echo "### Projects & Roles" >> README.md
+echo "- Owner of Husky Count Bot" >> README.md
+echo "- Co-creator: AV" >> README.md
+echo "- Owner of 3 Discord Servers:" >> README.md
+echo "  - 😎 [Cool Squad](https://discord.gg/RJAr4p6kHp)" >> README.md
+echo "  - 😎 [Cool Squad Emote Hub](https://discord.gg/QUgWtNcPHw)" >> README.md
+echo "  - 😎 [Cool Squad Content Hub](https://discord.gg/bHwaACPkmd)" >> README.md
+echo "- [Twitch Channel](https://www.twitch.tv/jonduffey1031)" >> README.md
+echo "" >> README.md
+echo "Rookie bot dev (props to AV himself)" >> README.md
+
+git init
+git add README.md
+git commit -m "Add personal details, projects, servers, links, streamers, personality traits, pet, GitHub accounts, bot info, furry origin, moderation history, and Instagram account"
+git branch -M main
+git remote add origin https://github.com/Jonduffey1031/Coding-info-who-is-Jon-Duffey.git
+git push -u origin main
